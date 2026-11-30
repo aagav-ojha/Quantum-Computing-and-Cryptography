@@ -2,7 +2,7 @@
 
 A collection of independent implementations exploring quantum algorithms, the implications of quantum computing for public-key cryptography, quantum key distribution (QKD), and lattice-based post-quantum cryptography (PQC). The work progresses from basic circuits to order finding on a quantum processor and then to software demonstrations of alternative cryptographic approaches.
 
-As an undergraduate student in Computer Engineering at Pulchowk Campus, Institute of Engineering (IOE), Nepal, my fifth-semester coursework introduced the foundations of quantum computing. These implementations were individual explorations motivated by personal interest, rather than coursework submissions. I primarily studied from Thomas Wong's *Introduction to Classical and Quantum Computing*, Michael A. Nielsen and Isaac L. Chuang's *Quantum Computation and Quantum Information*, other reference books, and IBM Quantum Learning courses.
+I am an undergraduate student in Electronics, Communication and Information Engineering at Pulchowk Campus, Institute of Engineering (IOE), Nepal. My fifth-semester coursework introduced the foundations of quantum computing. These implementations were individual explorations motivated by personal interest, rather than coursework submissions. I primarily studied from Thomas Wong's *Introduction to Classical and Quantum Computing*, other reference books, and IBM Quantum Learning courses.
 
 ## Development timeline
 
@@ -19,8 +19,8 @@ Dates refer to the approximate development periods, not the date of repository c
 
 | Section | Implementation |
 | --- | --- |
-| [01 — Quantum Computing Fundamentals](01_Quantum_Computing_Fundamentals/) | Quantum circuits, communication protocols, oracle algorithms and QFT |
-| [02 — Shor's Algorithm](02_Shors_Algorithm/) | QFT/IQFT, QPE, order finding, factorization and IBM hardware analysis |
+| [01 — Quantum Computing Fundamentals](01_Quantum_Computing_Fundamentals.ipynb) | Quantum circuits, communication protocols, oracle algorithms and QFT |
+| [02 — Shor's Algorithm](02_Shors_Algorithm.ipynb) | QFT/IQFT, QPE, order finding, factorization and IBM hardware analysis |
 | [03 — Quantum Key Distribution and IoT](03_Quantum_Key_Distribution_IoT/) | Simulated BB84, AES-GCM sensor messages and SQLite integration |
 | [04 — Post-Quantum Cryptography](04_Post_Quantum_Cryptography/) | Educational LWE encryption and noise experiment |
 
